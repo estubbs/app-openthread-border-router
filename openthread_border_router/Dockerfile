@@ -71,6 +71,8 @@ RUN \
         # The Meshcop service name is specified in `openthread-core-ha-config-posix.h`
         -DOTBR_WEB=ON \
         -DOTBR_BORDER_ROUTING=ON \
+        -DOTBR_DHCP6_PD=ON \
+        -DOTBR_DHCP6_PD_CLIENT=openthread \
         -DOTBR_REST=ON \
         -DOTBR_BACKBONE_ROUTER=ON \
         -DOTBR_TREL=ON \
@@ -156,6 +158,8 @@ RUN \
         # The Meshcop service name is specified in `openthread-core-ha-config-posix.h`
         -DOTBR_WEB=ON \
         -DOTBR_BORDER_ROUTING=ON \
+        -DOTBR_DHCP6_PD=ON \
+        -DOTBR_DHCP6_PD_CLIENT=openthread \
         -DOTBR_REST=ON \
         -DOTBR_BACKBONE_ROUTER=ON \
         -DOTBR_TREL=ON \

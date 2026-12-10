@@ -68,6 +68,7 @@ App configuration:
 | otbr_log_level     | Set the log level of the OpenThread BorderRouter Agent                            |
 | firewall           | Enable OpenThread Border Router firewall to block unnecessary traffic             |
 | nat64              | Enable NAT64 to allow Thread devices accessing IPv4 addresses                     |
+| dhcp6_pd           | Use a prefix delegated by the router (DHCPv6-PD), falling back to a generated one |
 | network_device     | IP address and port to connect to a network-based RCP (see below)                 |
 | beta               | Enable beta mode to run a newer, experimental version of OpenThread Border Router |
 

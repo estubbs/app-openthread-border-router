@@ -34,6 +34,13 @@ configuration:
     description: >-
       Enable IPv6 to IPv4 network address translation. This allows Thread
       devices to communicate with devices on the Internet.
+  dhcp6_pd:
+    name: DHCPv6 prefix delegation
+    description: >-
+      Request an IPv6 prefix for the Thread network from the router on the
+      backbone network, using DHCPv6 prefix delegation. If the router
+      offers none, the border router generates a prefix as it does
+      without this option.
   beta:
     name: Beta
     description: >-

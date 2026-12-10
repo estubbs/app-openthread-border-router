@@ -29,6 +29,11 @@ if bashio::config.true 'nat64'; then
     otctl dns server upstream enable
 fi
 
+if bashio::config.true 'dhcp6_pd'; then
+    bashio::log.info "Enabling DHCPv6 prefix delegation."
+    otctl br pd enable
+fi
+
 mdns_localhostname="$(hostname)-otbr"
 bashio::log.info "Setting OpenThread mDNS local hostname to ${mdns_localhostname}."
 otctl mdns localhostname "${mdns_localhostname}"
